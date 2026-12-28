@@ -1,6 +1,7 @@
 # Rayhan Khan
 
 CS senior at Penn State (May 2027), minor in AI Engineering. Always exploring AI's potential! 
+
 Also competed in Brawlhalla professionally since 2021 as "Raydish", reaching #1 in North America.
 
 Try my latest project! [Brawlhalla Cortex](https://brawlhalla-cortex.fly.dev)
