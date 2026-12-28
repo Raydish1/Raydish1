@@ -10,6 +10,4 @@ Try my latest agentic AI project! [Brawlhalla Cortex](https://brawlhalla-cortex.
 
 Previously a software development intern at Xiberlinc, a neuroscience startup in Tokyo (Jan to Apr 2026).
 
-[Portfolio](https://raydish1.github.io) · [LinkedIn](https://www.linkedin.com/in/rayhan-khan-a39384328)
-
-[rayhan.ak@outlook.com](mailto:rayhan.ak@outlook.com)
+[Portfolio](https://raydish1.github.io) · [LinkedIn](https://www.linkedin.com/in/rayhan-khan-a39384328) · [rayhan.ak@outlook.com](mailto:rayhan.ak@outlook.com)
