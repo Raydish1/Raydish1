@@ -1,3 +1,5 @@
+<img src="assets/profile.png" width="150" align="right" alt="Rayhan Khan">
+
 # Rayhan Khan
 
 CS senior at Penn State (May 2027), minor in AI Engineering. Always exploring AI's potential! 
