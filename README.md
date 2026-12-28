@@ -4,7 +4,7 @@ CS senior at Penn State (May 2027), minor in AI Engineering. Always exploring AI
 
 Also competed in Brawlhalla professionally since 2021 as "Raydish", reaching #1 in North America.
 
-Try my latest project! [Brawlhalla Cortex](https://brawlhalla-cortex.fly.dev)
+Try my latest agentic AI project! [Brawlhalla Cortex](https://brawlhalla-cortex.fly.dev)
 
 Previously a software development intern at Xiberlinc, a neuroscience startup in Tokyo (Jan to Apr 2026).
 
